@@ -1,0 +1,197 @@
+/* =========================
+   HINDUSTAN SHIPYARD LIMITED
+   Document Workflow System
+   ========================= */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+  color: #002b5b;
+}
+
+/* Navbar */
+
+.navbar {
+  background: #002b5b;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  color: #d4a017;
+}
+
+/* Dashboard Container */
+
+.dashboard-container {
+  padding: 30px;
+}
+
+/* Header Card */
+
+.header-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header-card h1 {
+  margin: 0;
+  color: #002b5b;
+}
+
+.header-card h3 {
+  margin-top: 10px;
+  color: #004a99;
+}
+
+/* Dashboard Cards */
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h1 {
+  margin: 10px 0;
+  color: #004a99;
+}
+
+.card h3 {
+  color: #555;
+}
+
+/* Tables */
+
+.table-container {
+  background: white;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #002b5b;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f8f9fa;
+}
+
+/* Login */
+
+.login-container {
+  width: 420px;
+  margin: 80px auto;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+.login-container h1 {
+  text-align: center;
+  color: #002b5b;
+  margin-bottom: 25px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background: #004a99;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: #002b5b;
+}
+
+/* Upload Page */
+
+.upload-box {
+  background: white;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.upload-box input[type="file"] {
+  margin-bottom: 15px;
+}
+
+.upload-box button {
+  background: #004a99;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upload-box button:hover {
+  background: #002b5b;
+}
+
+/* Footer */
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  color: #666;
+  padding: 20px;
+}
